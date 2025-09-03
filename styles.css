@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.content {
+    background-color: #1F2024;
+    overflow: hidden;
+    padding: 20px 0;
+    color: #FFFFFF;
+}
+
+.main-content {
+    padding: 20px;
+    height: auto;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-image: linear-gradient(to top, #1270e2, #000000, #000000);
+}
+
+/* Center content with flexible space */
+.main-content .mc-1 {
+    align-items: center;
+    text-align: center;
+}
+
+.main-content .mc-1 .btn {
+    background-color: #303239;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.main-content .mc-1 h1 {
+    padding: 5px;
+}
+
+.main-content .mc-1 p {
+    font-size: 14px;
+    color: #4B4E53;
+    padding: 5px;
+}
+
+.mc-2 {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.mc-2 .card {
+    max-width: 370px;
+    height: 200px;
+    padding: 20px;
+    background-color: #26272C;
+    border-radius: 10px;
+}
+
+.card .star-icons {
+    padding-bottom: 5px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #4B4E53;
+    padding: 5px;
+}
+
+.pro-img {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.card .profile .pro-img img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.mc-3 {
+    display: flex;
+    padding: 20px;
+    height: auto;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 80px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.ask {
+    width: 30%;
+}
+
+.ask h5 {
+    background-color: #26272C;
+    width: 40px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.ask h1 {
+    font-size: 40px;
+    padding: 10px;
+}
+
+.ask p {
+    font-size: 14px;
+    color: #4B4E53;
+    padding: 5px;
+}
+
+.ask button {
+    padding: 10px;
+    margin-top: 10px;
+    color: #FFFFFF;
+    background-color: #27282D;
+    border-radius: 10px;
+}
+
+.ed-des {
+    display: flex;
+    width: 50%;
+    margin-left: 120px;
+    flex-wrap: wrap;
+    height: auto;
+    gap: 10px;
+}
+
+.edit {
+    width: 60%;
+    margin-left: 80px;
+    flex-wrap: wrap;
+    background-color: #303239;
+    height: 40px;
+    text-align: left;
+    padding-top: 11px;
+    border-radius: 8px;
+}
+
+.edit .fa-plus {
+    padding-left: 20px;
+}
+
+.edit span {
+    padding-left: 20px;
+    color: #FFFFFF;
+}
+
+.mc-4 {
+    margin-top: 80px;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.mc-4 p {
+    font-size: 14px;
+    color: #4B4E53;
+    padding: 5px;
+    margin: auto;
+}
+
+.mc-4 .profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.mc-4 .pro-img img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.mc-4 button {
+    margin-top: 30px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.btn-1 {
+    background-color: #0466FE;
+    color: #FFFFFF;
+    gap: 10px;
+}
+
+.btn-1 i {
+    padding-left: 5px;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive container */
+.content, .main-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+/* Responsive cards grid */
+.mc-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Responsive FAQ section */
+.ed-des {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+/* Responsive buttons */
+button, .btn, .btn-1, .btn-2 {
+    width: 100%;
+    max-width: 220px;
+    margin: 8px 0;
+}
+
+/* Media queries for smaller screens */
+@media (max-width: 1024px) {
+    .main-content {
+        flex-direction: column;
+    }
+
+    .mc-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .mc-4 .profile .pro-img {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Adjust button sizes for larger tablets */
+    .ask button, .edit button {
+        width: 100%;
+        max-width: 240px;
+        margin: 10px auto;
+    }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 10px;
+    }
+
+    .mc-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .ask h1 {
+        font-size: 32px;
+    }
+
+    .mc-3 {
+        flex-direction: column;
+    }
+
+    .mc-4 {
+        padding: 10px;
+    }
+
+    .mc-4 .profile .pro-img {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .mc-4 .btn-1 {
+        width: 100%;
+    }
+
+    .ed-des {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .edit {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+/* Mobile first: For very small screens like phones */
+@media (max-width: 480px) {
+    .ask h1 {
+        font-size: 28px;
+    }
+
+    .ask p {
+        font-size: 12px;
+    }
+
+    .card {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        padding: 10px;
+    }
+
+    .btn, .btn-1, .ask button, .edit button {
+        width: 100%;
+    }
+
+    .mc-4 p {
+        font-size: 12px;
+    }
+}
